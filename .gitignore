@@ -41,3 +41,90 @@ $RECYCLE.BIN/
 Network Trash Folder
 Temporary Items
 .apdisk
+
+# =========================
+# SoapUI Specific Files
+# =========================
+
+# SoapUI settings and workspace
+settings.xml
+soapui-settings.xml
+*-settings.xml
+workspace.xml
+
+# SoapUI backup files
+*-backup-*.xml
+*.backup
+
+# SoapUI reports and results
+*-Results/
+*-results/
+reports/
+test-reports/
+
+# SoapUI logs
+soapui.log
+*.log
+error.log
+global-groovy.log
+
+# SoapUI Derby database
+db/
+derby.log
+
+# SoapUI cache
+cache/
+.soapuios/
+
+# JMeter files (if used with SoapUI)
+*.jmx.bak
+
+# =========================
+# Security & Credentials
+# =========================
+
+# Environment-specific configurations
+*.local.xml
+*-local.xml
+credentials.xml
+secrets.xml
+
+# IDE and Editor files
+# =========================
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# =========================
+# General
+# =========================
+
+# Temporary files
+*.tmp
+*.temp
+~$*
+
+# Archives
+*.zip
+*.tar.gz
+*.rar
+
+# Logs
+logs/
+*.log.*
