@@ -68,6 +68,35 @@ Before using these test projects, ensure you have:
 4. Select the `.xml` project file
 5. Click **Open**
 
+### Configuring Credentials
+
+**IMPORTANT**: All projects use property expansion for credentials. You must configure credentials before running tests.
+
+**Quick Setup:**
+
+1. Open your project in SoapUI
+2. Right-click on the project name
+3. Select **Custom Properties**
+4. Add the required properties for your project:
+
+   For SSO projects:
+   - `systemToken` - Your system authentication token
+   - `userName` - Your username/email
+   - `password` - Your password
+   - `userToken` - User authentication token (for change password operations)
+   - `newPassword` - New password value (for change password operations)
+
+   For SharePoint projects:
+   - `sharepoint_username` - SharePoint service account
+   - `sharepoint_password` - SharePoint password
+   - `sharepoint_domain` - Windows domain (e.g., DTGLAN)
+
+**Detailed Instructions**: See [docs/credentials-template.md](docs/credentials-template.md) for complete configuration guide including:
+- All required properties for each project
+- Environment variable configuration
+- External properties file setup
+- CI/CD integration examples
+
 ### Quick Start Example
 
 ```bash
