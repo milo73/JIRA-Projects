@@ -45,8 +45,8 @@ The following files currently contain hardcoded credentials and should be addres
 ```json
 {
     "systemToken":"24b30fc4-bc6b-49a8-906a-ec1e8ca9e8fc",
-    "userName":"m.diest@dtg.nl",
-    "password":"Welkom@01"
+    "userName":"m***@dtg.nl",
+    "password":"*****"
 }
 ```
 
